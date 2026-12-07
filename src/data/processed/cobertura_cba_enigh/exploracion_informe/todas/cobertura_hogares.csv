@@ -1,0 +1,325 @@
+﻿estrategia,nutriente,tipo,criterio,indicador,hogares_evaluables,hogares_afectados,hogares_expandidos,porcentaje
+CBA,ac_pantotenico,minimo,ia,alguno,13790,13787,3921264.0,99.97271288033654
+CBA,ac_pantotenico,minimo,ia,todos,13790,11971,3921264.0,86.22117766108072
+CBA,acido_folico,maximo,limite,alguno,13790,0,3921264.0,0.0
+CBA,acido_folico,maximo,limite,todos,13790,0,3921264.0,0.0
+CBA,azucar,maximo,limite,alguno,13790,13790,3921264.0,100.0
+CBA,azucar,maximo,limite,todos,13790,13790,3921264.0,100.0
+CBA,calcio,maximo,limite,alguno,13790,0,3921264.0,0.0
+CBA,calcio,maximo,limite,todos,13790,0,3921264.0,0.0
+CBA,calcio,minimo,ia,alguno,13790,13786,3921264.0,99.96631188310708
+CBA,calcio,minimo,ia,todos,13790,12976,3921264.0,94.15094214518584
+CBA,carbohidratos,minimo,min,alguno,13790,0,3921264.0,0.0
+CBA,carbohidratos,minimo,min,todos,13790,0,3921264.0,0.0
+CBA,cobre,maximo,limite,alguno,13790,0,3921264.0,0.0
+CBA,cobre,maximo,limite,todos,13790,0,3921264.0,0.0
+CBA,cobre,minimo,rdd,alguno,13790,0,3921264.0,0.0
+CBA,cobre,minimo,rdd,todos,13790,0,3921264.0,0.0
+CBA,cobre,minimo,rpe,alguno,13790,0,3921264.0,0.0
+CBA,cobre,minimo,rpe,todos,13790,0,3921264.0,0.0
+CBA,colesterol,maximo,limite,alguno,13790,6640,3921264.0,55.100345194814736
+CBA,colesterol,maximo,limite,todos,13790,1675,3921264.0,14.192107442906165
+CBA,fibra,minimo,min,alguno,13790,0,3921264.0,0.0
+CBA,fibra,minimo,min,todos,13790,0,3921264.0,0.0
+CBA,folato_fde,minimo,rdd,alguno,13790,6660,3921264.0,41.74296859380037
+CBA,folato_fde,minimo,rdd,todos,13790,750,3921264.0,4.462668160062674
+CBA,folato_fde,minimo,rpe,alguno,13790,422,3921264.0,2.735469991308925
+CBA,folato_fde,minimo,rpe,todos,13790,0,3921264.0,0.0
+CBA,fosforo,minimo,rdd,alguno,13790,4718,3921264.0,33.700561859645255
+CBA,fosforo,minimo,rdd,todos,13790,0,3921264.0,0.0
+CBA,fosforo,minimo,rpe,alguno,13790,2924,3921264.0,20.665377286507617
+CBA,fosforo,minimo,rpe,todos,13790,0,3921264.0,0.0
+CBA,grasas_saturadas,maximo,limite,alguno,13790,0,3921264.0,0.0
+CBA,grasas_saturadas,maximo,limite,todos,13790,0,3921264.0,0.0
+CBA,grasas_totales,maximo,limite,alguno,13790,0,3921264.0,0.0
+CBA,grasas_totales,maximo,limite,todos,13790,0,3921264.0,0.0
+CBA,grasas_totales,minimo,rdd,alguno,13790,11453,3921264.0,79.94957748317889
+CBA,grasas_totales,minimo,rdd,todos,13790,6902,3921264.0,43.027732894291226
+CBA,hierro,minimo,rdd,alguno,13790,13790,3921264.0,100.0
+CBA,hierro,minimo,rdd,todos,13790,13790,3921264.0,100.0
+CBA,hierro,minimo,rpe,alguno,13790,13788,3921264.0,99.97569661211283
+CBA,hierro,minimo,rpe,todos,13790,13267,3921264.0,96.03163673754177
+CBA,magnesio,minimo,rdd,alguno,13790,891,3921264.0,7.0142943703866925
+CBA,magnesio,minimo,rdd,todos,13790,0,3921264.0,0.0
+CBA,magnesio,minimo,rpe,alguno,13790,0,3921264.0,0.0
+CBA,magnesio,minimo,rpe,todos,13790,0,3921264.0,0.0
+CBA,niacina,minimo,rdd,alguno,13790,5932,3921264.0,38.2425921845609
+CBA,niacina,minimo,rdd,todos,13790,482,3921264.0,2.931376209303939
+CBA,niacina,minimo,rpe,alguno,13790,0,3921264.0,0.0
+CBA,niacina,minimo,rpe,todos,13790,0,3921264.0,0.0
+CBA,potasio,minimo,ia,alguno,13790,13790,3921264.0,100.0
+CBA,potasio,minimo,ia,todos,13790,13790,3921264.0,100.0
+CBA,proteina,minimo,rdd,alguno,13790,7454,3921264.0,50.180707037322655
+CBA,proteina,minimo,rdd,todos,13790,596,3921264.0,4.024212600834833
+CBA,proteina,minimo,rpe,alguno,13790,0,3921264.0,0.0
+CBA,proteina,minimo,rpe,todos,13790,0,3921264.0,0.0
+CBA,retinol,maximo,limite,alguno,13790,0,3921264.0,0.0
+CBA,retinol,maximo,limite,todos,13790,0,3921264.0,0.0
+CBA,riboflavina,minimo,rdd,alguno,13790,11878,3921264.0,83.89626406179232
+CBA,riboflavina,minimo,rdd,todos,13790,4335,3921264.0,27.671715038824217
+CBA,riboflavina,minimo,rpe,alguno,13790,3445,3921264.0,22.27748501503597
+CBA,riboflavina,minimo,rpe,todos,13790,391,3921264.0,2.4114928247626275
+CBA,selenio,maximo,limite,alguno,13790,0,3921264.0,0.0
+CBA,selenio,maximo,limite,todos,13790,0,3921264.0,0.0
+CBA,selenio,minimo,rdd,alguno,13790,0,3921264.0,0.0
+CBA,selenio,minimo,rdd,todos,13790,0,3921264.0,0.0
+CBA,selenio,minimo,rpe,alguno,13790,0,3921264.0,0.0
+CBA,selenio,minimo,rpe,todos,13790,0,3921264.0,0.0
+CBA,sodio,maximo,limite,alguno,13790,13790,3921264.0,100.0
+CBA,sodio,maximo,limite,todos,13790,13790,3921264.0,100.0
+CBA,sodio,minimo,ia,alguno,13790,0,3921264.0,0.0
+CBA,sodio,minimo,ia,todos,13790,0,3921264.0,0.0
+CBA,tiamina,minimo,rdd,alguno,13790,0,3921264.0,0.0
+CBA,tiamina,minimo,rdd,todos,13790,0,3921264.0,0.0
+CBA,tiamina,minimo,rpe,alguno,13790,0,3921264.0,0.0
+CBA,tiamina,minimo,rpe,todos,13790,0,3921264.0,0.0
+CBA,vitamina_a_rae,minimo,rdd,alguno,13790,13790,3921264.0,100.0
+CBA,vitamina_a_rae,minimo,rdd,todos,13790,13790,3921264.0,100.0
+CBA,vitamina_a_rae,minimo,rpe,alguno,13790,13786,3921264.0,99.96784200196672
+CBA,vitamina_a_rae,minimo,rpe,todos,13790,12021,3921264.0,85.59339539495427
+CBA,vitamina_b12,minimo,rdd,alguno,13790,13789,3921264.0,99.99701626822372
+CBA,vitamina_b12,minimo,rdd,todos,13790,12508,3921264.0,89.9450024277886
+CBA,vitamina_b12,minimo,rpe,alguno,13790,13643,3921264.0,98.7333421060148
+CBA,vitamina_b12,minimo,rpe,todos,13790,8206,3921264.0,53.96078917410304
+CBA,vitamina_b6,maximo,limite,alguno,13790,0,3921264.0,0.0
+CBA,vitamina_b6,maximo,limite,todos,13790,0,3921264.0,0.0
+CBA,vitamina_b6,minimo,rdd,alguno,13790,0,3921264.0,0.0
+CBA,vitamina_b6,minimo,rdd,todos,13790,0,3921264.0,0.0
+CBA,vitamina_b6,minimo,rpe,alguno,13790,0,3921264.0,0.0
+CBA,vitamina_b6,minimo,rpe,todos,13790,0,3921264.0,0.0
+CBA,vitamina_c,minimo,rdd,alguno,13790,0,3921264.0,0.0
+CBA,vitamina_c,minimo,rdd,todos,13790,0,3921264.0,0.0
+CBA,vitamina_c,minimo,rpe,alguno,13790,0,3921264.0,0.0
+CBA,vitamina_c,minimo,rpe,todos,13790,0,3921264.0,0.0
+CBA,vitamina_d,maximo,limite,alguno,13790,0,3921264.0,0.0
+CBA,vitamina_d,maximo,limite,todos,13790,0,3921264.0,0.0
+CBA,vitamina_d,minimo,ia,alguno,13790,13790,3921264.0,100.0
+CBA,vitamina_d,minimo,ia,todos,13790,13790,3921264.0,100.0
+CBA,vitamina_e,maximo,limite,alguno,13790,0,3921264.0,0.0
+CBA,vitamina_e,maximo,limite,todos,13790,0,3921264.0,0.0
+CBA,vitamina_e,minimo,rdd,alguno,13790,13790,3921264.0,100.0
+CBA,vitamina_e,minimo,rdd,todos,13790,13790,3921264.0,100.0
+CBA,vitamina_e,minimo,rpe,alguno,13790,13790,3921264.0,100.0
+CBA,vitamina_e,minimo,rpe,todos,13790,13790,3921264.0,100.0
+CBA,vitamina_k,minimo,ia,alguno,13790,0,3921264.0,0.0
+CBA,vitamina_k,minimo,ia,todos,13790,0,3921264.0,0.0
+CBA,zinc,minimo,rdd,alguno,13790,13790,3921264.0,100.0
+CBA,zinc,minimo,rdd,todos,13790,13790,3921264.0,100.0
+CBA,zinc,minimo,rpe,alguno,13790,13790,3921264.0,100.0
+CBA,zinc,minimo,rpe,todos,13790,12741,3921264.0,92.79467028998812
+Cobertura maxima,ac_pantotenico,minimo,ia,alguno,13790,1633,3921264.0,13.445842973082147
+Cobertura maxima,ac_pantotenico,minimo,ia,todos,13790,1,3921264.0,0.005788949685611578
+Cobertura maxima,acido_folico,maximo,limite,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,acido_folico,maximo,limite,todos,13790,0,3921264.0,0.0
+Cobertura maxima,azucar,maximo,limite,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,azucar,maximo,limite,todos,13790,0,3921264.0,0.0
+Cobertura maxima,calcio,maximo,limite,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,calcio,maximo,limite,todos,13790,0,3921264.0,0.0
+Cobertura maxima,calcio,minimo,ia,alguno,13790,338,3921264.0,2.6678387377131454
+Cobertura maxima,calcio,minimo,ia,todos,13790,0,3921264.0,0.0
+Cobertura maxima,carbohidratos,minimo,min,alguno,13790,184,3921264.0,1.3637949395909075
+Cobertura maxima,carbohidratos,minimo,min,todos,13790,0,3921264.0,0.0
+Cobertura maxima,cobre,maximo,limite,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,cobre,maximo,limite,todos,13790,0,3921264.0,0.0
+Cobertura maxima,cobre,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,cobre,minimo,rdd,todos,13790,0,3921264.0,0.0
+Cobertura maxima,cobre,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,cobre,minimo,rpe,todos,13790,0,3921264.0,0.0
+Cobertura maxima,colesterol,maximo,limite,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,colesterol,maximo,limite,todos,13790,0,3921264.0,0.0
+Cobertura maxima,fibra,minimo,min,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,fibra,minimo,min,todos,13790,0,3921264.0,0.0
+Cobertura maxima,folato_fde,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,folato_fde,minimo,rdd,todos,13790,0,3921264.0,0.0
+Cobertura maxima,folato_fde,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,folato_fde,minimo,rpe,todos,13790,0,3921264.0,0.0
+Cobertura maxima,fosforo,minimo,rdd,alguno,13790,874,3921264.0,5.935254550573489
+Cobertura maxima,fosforo,minimo,rdd,todos,13790,0,3921264.0,0.0
+Cobertura maxima,fosforo,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,fosforo,minimo,rpe,todos,13790,0,3921264.0,0.0
+Cobertura maxima,grasas_saturadas,maximo,limite,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,grasas_saturadas,maximo,limite,todos,13790,0,3921264.0,0.0
+Cobertura maxima,grasas_totales,maximo,limite,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,grasas_totales,maximo,limite,todos,13790,0,3921264.0,0.0
+Cobertura maxima,grasas_totales,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,grasas_totales,minimo,rdd,todos,13790,0,3921264.0,0.0
+Cobertura maxima,hierro,minimo,rdd,alguno,13790,349,3921264.0,2.21109825811269
+Cobertura maxima,hierro,minimo,rdd,todos,13790,0,3921264.0,0.0
+Cobertura maxima,hierro,minimo,rpe,alguno,13790,92,3921264.0,0.5784104309222741
+Cobertura maxima,hierro,minimo,rpe,todos,13790,0,3921264.0,0.0
+Cobertura maxima,magnesio,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,magnesio,minimo,rdd,todos,13790,0,3921264.0,0.0
+Cobertura maxima,magnesio,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,magnesio,minimo,rpe,todos,13790,0,3921264.0,0.0
+Cobertura maxima,niacina,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,niacina,minimo,rdd,todos,13790,0,3921264.0,0.0
+Cobertura maxima,niacina,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,niacina,minimo,rpe,todos,13790,0,3921264.0,0.0
+Cobertura maxima,potasio,minimo,ia,alguno,13790,3139,3921264.0,22.286742234136746
+Cobertura maxima,potasio,minimo,ia,todos,13790,0,3921264.0,0.0
+Cobertura maxima,proteina,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,proteina,minimo,rdd,todos,13790,0,3921264.0,0.0
+Cobertura maxima,proteina,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,proteina,minimo,rpe,todos,13790,0,3921264.0,0.0
+Cobertura maxima,retinol,maximo,limite,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,retinol,maximo,limite,todos,13790,0,3921264.0,0.0
+Cobertura maxima,riboflavina,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,riboflavina,minimo,rdd,todos,13790,0,3921264.0,0.0
+Cobertura maxima,riboflavina,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,riboflavina,minimo,rpe,todos,13790,0,3921264.0,0.0
+Cobertura maxima,selenio,maximo,limite,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,selenio,maximo,limite,todos,13790,0,3921264.0,0.0
+Cobertura maxima,selenio,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,selenio,minimo,rdd,todos,13790,0,3921264.0,0.0
+Cobertura maxima,selenio,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,selenio,minimo,rpe,todos,13790,0,3921264.0,0.0
+Cobertura maxima,sodio,maximo,limite,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,sodio,maximo,limite,todos,13790,0,3921264.0,0.0
+Cobertura maxima,sodio,minimo,ia,alguno,13790,7045,3921264.0,50.37452209287617
+Cobertura maxima,sodio,minimo,ia,todos,13790,0,3921264.0,0.0
+Cobertura maxima,tiamina,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,tiamina,minimo,rdd,todos,13790,0,3921264.0,0.0
+Cobertura maxima,tiamina,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,tiamina,minimo,rpe,todos,13790,0,3921264.0,0.0
+Cobertura maxima,vitamina_a_rae,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,vitamina_a_rae,minimo,rdd,todos,13790,0,3921264.0,0.0
+Cobertura maxima,vitamina_a_rae,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,vitamina_a_rae,minimo,rpe,todos,13790,0,3921264.0,0.0
+Cobertura maxima,vitamina_b12,minimo,rdd,alguno,13790,118,3921264.0,0.7954832931422113
+Cobertura maxima,vitamina_b12,minimo,rdd,todos,13790,0,3921264.0,0.0
+Cobertura maxima,vitamina_b12,minimo,rpe,alguno,13790,47,3921264.0,0.3253032695579792
+Cobertura maxima,vitamina_b12,minimo,rpe,todos,13790,0,3921264.0,0.0
+Cobertura maxima,vitamina_b6,maximo,limite,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,vitamina_b6,maximo,limite,todos,13790,0,3921264.0,0.0
+Cobertura maxima,vitamina_b6,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,vitamina_b6,minimo,rdd,todos,13790,0,3921264.0,0.0
+Cobertura maxima,vitamina_b6,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,vitamina_b6,minimo,rpe,todos,13790,0,3921264.0,0.0
+Cobertura maxima,vitamina_c,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,vitamina_c,minimo,rdd,todos,13790,0,3921264.0,0.0
+Cobertura maxima,vitamina_c,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,vitamina_c,minimo,rpe,todos,13790,0,3921264.0,0.0
+Cobertura maxima,vitamina_d,maximo,limite,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,vitamina_d,maximo,limite,todos,13790,0,3921264.0,0.0
+Cobertura maxima,vitamina_d,minimo,ia,alguno,13790,7869,3921264.0,60.63226041398896
+Cobertura maxima,vitamina_d,minimo,ia,todos,13790,1505,3921264.0,12.145598970127999
+Cobertura maxima,vitamina_e,maximo,limite,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,vitamina_e,maximo,limite,todos,13790,0,3921264.0,0.0
+Cobertura maxima,vitamina_e,minimo,rdd,alguno,13790,9331,3921264.0,68.8284185915562
+Cobertura maxima,vitamina_e,minimo,rdd,todos,13790,2403,3921264.0,15.094597048298711
+Cobertura maxima,vitamina_e,minimo,rpe,alguno,13790,4997,3921264.0,37.93044793719576
+Cobertura maxima,vitamina_e,minimo,rpe,todos,13790,895,3921264.0,5.415728193766092
+Cobertura maxima,vitamina_k,minimo,ia,alguno,13790,0,3921264.0,0.0
+Cobertura maxima,vitamina_k,minimo,ia,todos,13790,0,3921264.0,0.0
+Cobertura maxima,zinc,minimo,rdd,alguno,13790,5149,3921264.0,42.62658673325744
+Cobertura maxima,zinc,minimo,rdd,todos,13790,590,3921264.0,5.158770233271721
+Cobertura maxima,zinc,minimo,rpe,alguno,13790,2490,3921264.0,20.76980789867757
+Cobertura maxima,zinc,minimo,rpe,todos,13790,171,3921264.0,1.5592676239090253
+Costo minimo,ac_pantotenico,minimo,ia,alguno,13790,0,3921264.0,0.0
+Costo minimo,ac_pantotenico,minimo,ia,todos,13790,0,3921264.0,0.0
+Costo minimo,acido_folico,maximo,limite,alguno,13790,0,3921264.0,0.0
+Costo minimo,acido_folico,maximo,limite,todos,13790,0,3921264.0,0.0
+Costo minimo,azucar,maximo,limite,alguno,13790,0,3921264.0,0.0
+Costo minimo,azucar,maximo,limite,todos,13790,0,3921264.0,0.0
+Costo minimo,calcio,maximo,limite,alguno,13790,0,3921264.0,0.0
+Costo minimo,calcio,maximo,limite,todos,13790,0,3921264.0,0.0
+Costo minimo,calcio,minimo,ia,alguno,13790,0,3921264.0,0.0
+Costo minimo,calcio,minimo,ia,todos,13790,0,3921264.0,0.0
+Costo minimo,carbohidratos,minimo,min,alguno,13790,0,3921264.0,0.0
+Costo minimo,carbohidratos,minimo,min,todos,13790,0,3921264.0,0.0
+Costo minimo,cobre,maximo,limite,alguno,13790,0,3921264.0,0.0
+Costo minimo,cobre,maximo,limite,todos,13790,0,3921264.0,0.0
+Costo minimo,cobre,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Costo minimo,cobre,minimo,rdd,todos,13790,0,3921264.0,0.0
+Costo minimo,cobre,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Costo minimo,cobre,minimo,rpe,todos,13790,0,3921264.0,0.0
+Costo minimo,colesterol,maximo,limite,alguno,13790,6789,3921264.0,56.149012155264224
+Costo minimo,colesterol,maximo,limite,todos,13790,1522,3921264.0,12.815229987065397
+Costo minimo,fibra,minimo,min,alguno,13790,0,3921264.0,0.0
+Costo minimo,fibra,minimo,min,todos,13790,0,3921264.0,0.0
+Costo minimo,folato_fde,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Costo minimo,folato_fde,minimo,rdd,todos,13790,0,3921264.0,0.0
+Costo minimo,folato_fde,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Costo minimo,folato_fde,minimo,rpe,todos,13790,0,3921264.0,0.0
+Costo minimo,fosforo,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Costo minimo,fosforo,minimo,rdd,todos,13790,0,3921264.0,0.0
+Costo minimo,fosforo,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Costo minimo,fosforo,minimo,rpe,todos,13790,0,3921264.0,0.0
+Costo minimo,grasas_saturadas,maximo,limite,alguno,13790,0,3921264.0,0.0
+Costo minimo,grasas_saturadas,maximo,limite,todos,13790,0,3921264.0,0.0
+Costo minimo,grasas_totales,maximo,limite,alguno,13790,0,3921264.0,0.0
+Costo minimo,grasas_totales,maximo,limite,todos,13790,0,3921264.0,0.0
+Costo minimo,grasas_totales,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Costo minimo,grasas_totales,minimo,rdd,todos,13790,0,3921264.0,0.0
+Costo minimo,hierro,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Costo minimo,hierro,minimo,rdd,todos,13790,0,3921264.0,0.0
+Costo minimo,hierro,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Costo minimo,hierro,minimo,rpe,todos,13790,0,3921264.0,0.0
+Costo minimo,magnesio,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Costo minimo,magnesio,minimo,rdd,todos,13790,0,3921264.0,0.0
+Costo minimo,magnesio,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Costo minimo,magnesio,minimo,rpe,todos,13790,0,3921264.0,0.0
+Costo minimo,niacina,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Costo minimo,niacina,minimo,rdd,todos,13790,0,3921264.0,0.0
+Costo minimo,niacina,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Costo minimo,niacina,minimo,rpe,todos,13790,0,3921264.0,0.0
+Costo minimo,potasio,minimo,ia,alguno,13790,0,3921264.0,0.0
+Costo minimo,potasio,minimo,ia,todos,13790,0,3921264.0,0.0
+Costo minimo,proteina,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Costo minimo,proteina,minimo,rdd,todos,13790,0,3921264.0,0.0
+Costo minimo,proteina,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Costo minimo,proteina,minimo,rpe,todos,13790,0,3921264.0,0.0
+Costo minimo,retinol,maximo,limite,alguno,13790,0,3921264.0,0.0
+Costo minimo,retinol,maximo,limite,todos,13790,0,3921264.0,0.0
+Costo minimo,riboflavina,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Costo minimo,riboflavina,minimo,rdd,todos,13790,0,3921264.0,0.0
+Costo minimo,riboflavina,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Costo minimo,riboflavina,minimo,rpe,todos,13790,0,3921264.0,0.0
+Costo minimo,selenio,maximo,limite,alguno,13790,0,3921264.0,0.0
+Costo minimo,selenio,maximo,limite,todos,13790,0,3921264.0,0.0
+Costo minimo,selenio,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Costo minimo,selenio,minimo,rdd,todos,13790,0,3921264.0,0.0
+Costo minimo,selenio,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Costo minimo,selenio,minimo,rpe,todos,13790,0,3921264.0,0.0
+Costo minimo,sodio,maximo,limite,alguno,13790,0,3921264.0,0.0
+Costo minimo,sodio,maximo,limite,todos,13790,0,3921264.0,0.0
+Costo minimo,sodio,minimo,ia,alguno,13790,7045,3921264.0,50.37452209287617
+Costo minimo,sodio,minimo,ia,todos,13790,0,3921264.0,0.0
+Costo minimo,tiamina,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Costo minimo,tiamina,minimo,rdd,todos,13790,0,3921264.0,0.0
+Costo minimo,tiamina,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Costo minimo,tiamina,minimo,rpe,todos,13790,0,3921264.0,0.0
+Costo minimo,vitamina_a_rae,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Costo minimo,vitamina_a_rae,minimo,rdd,todos,13790,0,3921264.0,0.0
+Costo minimo,vitamina_a_rae,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Costo minimo,vitamina_a_rae,minimo,rpe,todos,13790,0,3921264.0,0.0
+Costo minimo,vitamina_b12,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Costo minimo,vitamina_b12,minimo,rdd,todos,13790,0,3921264.0,0.0
+Costo minimo,vitamina_b12,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Costo minimo,vitamina_b12,minimo,rpe,todos,13790,0,3921264.0,0.0
+Costo minimo,vitamina_b6,maximo,limite,alguno,13790,0,3921264.0,0.0
+Costo minimo,vitamina_b6,maximo,limite,todos,13790,0,3921264.0,0.0
+Costo minimo,vitamina_b6,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Costo minimo,vitamina_b6,minimo,rdd,todos,13790,0,3921264.0,0.0
+Costo minimo,vitamina_b6,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Costo minimo,vitamina_b6,minimo,rpe,todos,13790,0,3921264.0,0.0
+Costo minimo,vitamina_c,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Costo minimo,vitamina_c,minimo,rdd,todos,13790,0,3921264.0,0.0
+Costo minimo,vitamina_c,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Costo minimo,vitamina_c,minimo,rpe,todos,13790,0,3921264.0,0.0
+Costo minimo,vitamina_d,maximo,limite,alguno,13790,0,3921264.0,0.0
+Costo minimo,vitamina_d,maximo,limite,todos,13790,0,3921264.0,0.0
+Costo minimo,vitamina_d,minimo,ia,alguno,13790,0,3921264.0,0.0
+Costo minimo,vitamina_d,minimo,ia,todos,13790,0,3921264.0,0.0
+Costo minimo,vitamina_e,maximo,limite,alguno,13790,0,3921264.0,0.0
+Costo minimo,vitamina_e,maximo,limite,todos,13790,0,3921264.0,0.0
+Costo minimo,vitamina_e,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Costo minimo,vitamina_e,minimo,rdd,todos,13790,0,3921264.0,0.0
+Costo minimo,vitamina_e,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Costo minimo,vitamina_e,minimo,rpe,todos,13790,0,3921264.0,0.0
+Costo minimo,vitamina_k,minimo,ia,alguno,13790,0,3921264.0,0.0
+Costo minimo,vitamina_k,minimo,ia,todos,13790,0,3921264.0,0.0
+Costo minimo,zinc,minimo,rdd,alguno,13790,0,3921264.0,0.0
+Costo minimo,zinc,minimo,rdd,todos,13790,0,3921264.0,0.0
+Costo minimo,zinc,minimo,rpe,alguno,13790,0,3921264.0,0.0
+Costo minimo,zinc,minimo,rpe,todos,13790,0,3921264.0,0.0

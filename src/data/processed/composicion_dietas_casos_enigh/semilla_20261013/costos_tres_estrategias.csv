@@ -1,0 +1,3 @@
+area,hogar_id,costo_cba_q,costo_minimo_q,costo_cobertura_maxima_q,variacion_costo_minimo_pct,variacion_costo_cobertura_maxima_pct,diferencia_vs_maximo_guardado_q,convergio,motivo_parada
+rural,7373.0,55.66303062347311,59.29664245036569,55.66303074579789,6.527872784131672,2.1975945507790584e-07,-7.105427357601002e-15,True,tolerancia alcanzada
+urbana,3191.0,92.1677474385344,87.88507988217764,92.16774754615678,-4.646601089185598,1.1676792865955576e-07,-2.842170943040401e-14,True,tolerancia alcanzada

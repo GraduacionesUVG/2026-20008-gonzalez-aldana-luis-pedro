@@ -1,0 +1,17 @@
+{
+  "area": "todas",
+  "nutrientes": [],
+  "respaldo": "c:\\Users\\lp109\\Projects\\canasta-inteligente-gt\\data\\processed\\cobertura_cba_enigh\\respaldos_kernel\\20261010_190512_54ad12d0",
+  "factores": [
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1.0
+  ],
+  "hogares": 13790,
+  "metodo": "Reduccion proporcional de porciones",
+  "tolerancia_relativa": 1e-05
+}

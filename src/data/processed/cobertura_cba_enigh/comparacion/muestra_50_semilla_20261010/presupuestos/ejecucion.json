@@ -1,0 +1,15 @@
+{
+  "estado": "completa",
+  "factores": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "hogares_solicitados": 50,
+  "parametros": {
+    "tolerancia_pp": 0.5,
+    "paso_fraccion": 0.01,
+    "max_iteraciones": 30,
+    "max_reintentos": 8
+  }
+}

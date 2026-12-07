@@ -1,0 +1,13 @@
+{
+  "semilla": 20261013,
+  "respaldo": "c:\\Users\\lp109\\Projects\\canasta-inteligente-gt\\data\\processed\\cobertura_cba_enigh\\respaldos_kernel\\20261010_190512_54ad12d0",
+  "seleccion": "Uniforme entre hogares de cuatro integrantes evaluados por area",
+  "escenario": "hierro_baja_disponiblidad",
+  "penalizaciones": {
+    "energia": 1.0,
+    "colesterol": 0.01
+  },
+  "limites_adicionales_alimentos": null,
+  "tope_presupuestario": null,
+  "sha256_persona": "ee2eac9a6f2d07540b3bd5f3aa8a1187982c683546ae64e6e4faefa736cd7daa"
+}

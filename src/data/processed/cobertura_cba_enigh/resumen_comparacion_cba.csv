@@ -1,0 +1,5 @@
+﻿area,escenario,modelos,media_entre_modelos_pct,minima_media_familiar_pct,modelos_con_deficits,modelos_con_excesos,modelos_con_minimos_no_evaluables
+rural,ajustada_a_energia,7051,79.57918268090245,72.82731033105279,7051,7051,6286
+rural,original_por_persona,7051,82.37190641799482,76.28761927107499,7051,7051,6286
+urbana,ajustada_a_energia,7051,83.52154514216657,77.28219121450073,7051,7051,6286
+urbana,original_por_persona,7051,84.82896811157897,77.67848591176629,7051,7051,6286
