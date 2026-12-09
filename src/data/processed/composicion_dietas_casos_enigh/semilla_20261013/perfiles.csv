@@ -1,0 +1,9 @@
+area,hogar_id,persona_id,edad,sexo,peso_referencia_kg,talla_referencia_m,actividad,embarazo,lactancia
+rural,7373.0,7373.0_1.0,32.0,hombre,59.17119999999999,1.64,low,False,False
+rural,7373.0,7373.0_3.0,8.0,hombre,25.487959687370775,1.272651,low,False,False
+rural,7373.0,7373.0_4.0,6.0,hombre,20.578590811490006,1.1595090000000001,low,False,False
+rural,7373.0,7373.0_2.0,31.0,mujer,48.8422,1.49,low,False,False
+urbana,3191.0,3191.0_3.0,15.0,hombre,56.44959558996417,1.68958,low,False,False
+urbana,3191.0,3191.0_4.0,8.0,mujer,25.11527060243888,1.265558,low,False,False
+urbana,3191.0,3191.0_1.0,46.0,hombre,59.17119999999999,1.64,low,False,False
+urbana,3191.0,3191.0_2.0,42.0,mujer,48.8422,1.49,low,False,False

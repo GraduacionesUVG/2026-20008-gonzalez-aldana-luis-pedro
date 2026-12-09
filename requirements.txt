@@ -1,0 +1,17 @@
+# Dependencias de ejecución (compatibles con pyproject.toml).
+numpy
+pandas
+pyreadstat
+setuptools>=68
+pyarrow>=13.0.0
+pdfplumber
+rapidfuzz
+openpyxl
+matplotlib
+pulp>=3.3,<4
+# Ejecución de notebooks en VS Code o un servidor Jupyter existente.
+ipython
+ipykernel
+
+# Instala el paquete local en modo editable. Ejecutar desde la raíz del proyecto.
+-e .

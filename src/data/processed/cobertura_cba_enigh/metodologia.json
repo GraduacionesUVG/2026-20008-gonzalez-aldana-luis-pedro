@@ -1,0 +1,56 @@
+{
+  "anio_cba": 2026,
+  "mes_cba": "Agosto",
+  "tipos_elegibles": 7051,
+  "poblacion_elegible": 13532739,
+  "poblacion_total": 17391788,
+  "edad_minima_integrantes": 2,
+  "edades_representativas": {
+    "2": 2.0,
+    "3": 3.0,
+    "4": 4.0,
+    "5": 5.0,
+    "6": 6.0,
+    "7": 7.0,
+    "8": 8.0,
+    "9": 9.0,
+    "10": 10.0,
+    "11": 11.0,
+    "12": 12.0,
+    "13": 13.0,
+    "14-15": 14.0,
+    "16-17": 16.0,
+    "18": 18.0,
+    "19": 19.0,
+    "20-29": 24.0,
+    "30-49": 39.0,
+    "50": 50.0,
+    "51-59": 55.0,
+    "60-64": 62.0,
+    "65-69": 67.0,
+    "70": 70.0,
+    "71+": 75.0
+  },
+  "alturas_adultas_m": {
+    "hombre": 1.64,
+    "mujer": 1.49
+  },
+  "alturas_personalizadas_m": [],
+  "naf": "low",
+  "cobertura": "Media por integrante de min(aporte/RDD_o_IA*100,100); luego media de integrantes por familia.",
+  "hierro_zinc": "Baja biodisponibilidad; las demas alternativas solo se conservan en el detalle.",
+  "faltantes": "Se omiten del promedio evaluable y se reportan; media completa nula si faltan minimos.",
+  "limites": "Maximos y energia se reportan aparte; no se promedian con los minimos.",
+  "escenarios": {
+    "original_por_persona": "Una racion CBA per capita completa por integrante.",
+    "ajustada_a_energia": "Cada racion se escala a la energia requerida por su integrante."
+  },
+  "areas": "Ambas CBA se aplican como escenarios a todos los tipos; no sumar las areas como poblaciones independientes.",
+  "productos_omitidos": [
+    "Café molido",
+    "Agua purificada",
+    "Desayuno o cena continental (bebida y dos acompañamientos elaborados)",
+    "Almuerzo o cena simple (bebida, carne de pollo y acompañamiento) excluye gaseosa"
+  ],
+  "advertencia": "CBA vinculada al catalogo con las exclusiones y correspondencias del notebook; perfiles artificiales, no diagnostico."
+}

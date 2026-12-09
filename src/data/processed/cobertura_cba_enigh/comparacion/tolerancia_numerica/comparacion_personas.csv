@@ -1,0 +1,139 @@
+nutriente,condicion,n_evaluados,n_excluidos,n_personas,porcentaje_muestra,poblacion_evaluable,poblacion_estimada,porcentaje_ponderado,estrategia
+acido_folico,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,CBA
+azucar,Por encima del limite,57564,0,57564,100.0,16379780.0,16379780.0,100.0,CBA
+calcio,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,CBA
+cobre,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,CBA
+cobre,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,CBA
+cobre,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,CBA
+colesterol,Por encima del limite,57564,0,17948,31.179209227989716,16379780.0,5807223.0,35.45360804601771,CBA
+folato_fde,Por debajo de RDD,57564,0,13165,22.870196650684456,16379780.0,3293286.0,20.105801176816783,CBA
+folato_fde,Por debajo de RPE,57564,0,424,0.7365714682787854,16379780.0,107834.0,0.6583360704478326,CBA
+fosforo,Por debajo de RDD,57564,0,6003,10.428392745465915,16379780.0,1682955.0,10.27458854758733,CBA
+fosforo,Por debajo de RPE,57564,0,3146,5.4652213188798555,16379780.0,872734.0,5.328117960070282,CBA
+grasas_saturadas,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,CBA
+grasas_totales,Por debajo de RDD,57564,0,39529,68.6696546452644,16379780.0,10490835.0,64.04747194406762,CBA
+grasas_totales,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,CBA
+hierro,Por debajo de RDD,57564,0,57564,100.0,16379780.0,16379780.0,100.0,CBA
+hierro,Por debajo de RPE,57564,0,57030,99.07233687721492,16379780.0,16219827.0,99.0234728427366,CBA
+magnesio,Por debajo de RDD,57564,0,920,1.5982211104162323,16379780.0,281599.0,1.7191867045833338,CBA
+magnesio,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,CBA
+niacina,Por debajo de RDD,57564,0,10041,17.44319366270586,16379780.0,2558718.0,15.621198819520165,CBA
+niacina,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,CBA
+proteina,Por debajo de RDD,57564,0,11313,19.652908067542214,16379780.0,2957112.0,18.05342928903807,CBA
+proteina,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,CBA
+retinol,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,CBA
+riboflavina,Por debajo de RDD,57564,0,33444,58.098811757348344,16379780.0,8943777.0,54.602546554349324,CBA
+riboflavina,Por debajo de RPE,57564,0,4607,8.003265930095198,16379780.0,1168718.0,7.135126357008458,CBA
+selenio,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,CBA
+selenio,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,CBA
+selenio,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,CBA
+sodio,Por encima del limite,57564,0,57564,100.0,16379780.0,16379780.0,100.0,CBA
+tiamina,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,CBA
+tiamina,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,CBA
+vitamina_a_rae,Por debajo de RDD,57564,0,57564,100.0,16379780.0,16379780.0,100.0,CBA
+vitamina_a_rae,Por debajo de RPE,57564,0,55354,96.16079494128275,16379780.0,15683231.0,95.74750698727334,CBA
+vitamina_b12,Por debajo de RDD,57564,0,56093,97.44458342019318,16379780.0,15933240.0,97.27383395869786,CBA
+vitamina_b12,Por debajo de RPE,57564,0,47359,82.27190605239386,16379780.0,13100071.0,79.97708760435121,CBA
+vitamina_b6,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,CBA
+vitamina_b6,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,CBA
+vitamina_b6,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,CBA
+vitamina_c,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,CBA
+vitamina_c,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,CBA
+vitamina_d,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,CBA
+vitamina_e,Por debajo de RDD,57564,0,57564,100.0,16379780.0,16379780.0,100.0,CBA
+vitamina_e,Por debajo de RPE,57564,0,57564,100.0,16379780.0,16379780.0,100.0,CBA
+vitamina_e,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,CBA
+zinc,Por debajo de RDD,57564,0,57564,100.0,16379780.0,16379780.0,100.0,CBA
+zinc,Por debajo de RPE,57564,0,56499,98.14988534500729,16379780.0,16094309.0,98.25717439428368,CBA
+acido_folico,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+azucar,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+calcio,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+cobre,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+cobre,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+cobre,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+colesterol,Por encima del limite,57564,0,17633,30.63199221735807,16379780.0,5696192.0,34.775754008906105,Costo minimo
+folato_fde,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+folato_fde,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+fosforo,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+fosforo,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+grasas_saturadas,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+grasas_totales,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+grasas_totales,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+hierro,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+hierro,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+magnesio,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+magnesio,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+niacina,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+niacina,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+proteina,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+proteina,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+retinol,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+riboflavina,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+riboflavina,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+selenio,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+selenio,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+selenio,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+sodio,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+tiamina,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+tiamina,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+vitamina_a_rae,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+vitamina_a_rae,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+vitamina_b12,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+vitamina_b12,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+vitamina_b6,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+vitamina_b6,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+vitamina_b6,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+vitamina_c,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+vitamina_c,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+vitamina_d,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+vitamina_e,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+vitamina_e,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+vitamina_e,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+zinc,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+zinc,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Costo minimo
+acido_folico,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+azucar,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+calcio,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+cobre,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+cobre,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+cobre,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+colesterol,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+folato_fde,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+folato_fde,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+fosforo,Por debajo de RDD,57564,0,902,1.566951566951567,16379780.0,239298.0,1.4609353727583643,Cobertura maxima
+fosforo,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+grasas_saturadas,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+grasas_totales,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+grasas_totales,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+hierro,Por debajo de RDD,57564,0,434,0.7539434368702661,16379780.0,106881.0,0.652517921486125,Cobertura maxima
+hierro,Por debajo de RPE,57564,0,95,0.16503370161906747,16379780.0,23387.0,0.1427796954537851,Cobertura maxima
+magnesio,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+magnesio,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+niacina,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+niacina,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+proteina,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+proteina,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+retinol,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+riboflavina,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+riboflavina,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+selenio,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+selenio,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+selenio,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+sodio,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+tiamina,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+tiamina,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+vitamina_a_rae,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+vitamina_a_rae,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+vitamina_b12,Por debajo de RDD,57564,0,118,0.20498922937947328,16379780.0,31193.0,0.19043601318210623,Cobertura maxima
+vitamina_b12,Por debajo de RPE,57564,0,47,0.0816482523799597,16379780.0,12756.0,0.07787650383582685,Cobertura maxima
+vitamina_b6,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+vitamina_b6,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+vitamina_b6,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+vitamina_c,Por debajo de RDD,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+vitamina_c,Por debajo de RPE,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+vitamina_d,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+vitamina_e,Por debajo de RDD,57564,0,23383,40.620874157459525,16379780.0,6514593.0,39.77216421710182,Cobertura maxima
+vitamina_e,Por debajo de RPE,57564,0,8969,15.580918629699118,16379780.0,2595261.0,15.844297054050786,Cobertura maxima
+vitamina_e,Por encima del limite,57564,0,0,0.0,16379780.0,0.0,0.0,Cobertura maxima
+zinc,Por debajo de RDD,57564,0,10207,17.73156834132444,16379780.0,3300034.0,20.14699831133263,Cobertura maxima
+zinc,Por debajo de RPE,57564,0,3173,5.512125634076853,16379780.0,1049011.0,6.40430457551933,Cobertura maxima

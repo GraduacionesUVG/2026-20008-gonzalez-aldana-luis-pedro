@@ -1,0 +1,21 @@
+{
+  "presupuesto": "Costo diario CBA ajustada del mismo hogar",
+  "penalizaciones_max": {
+    "energia": 10.0,
+    "colesterol": 10.0
+  },
+  "penalizaciones_min": {
+    "energia": 1.0,
+    "colesterol": 0.01
+  },
+  "pesos_nutrientes": "Uniformes: 1.0",
+  "parametros": {
+    "tolerancia_pp": 0.5,
+    "paso_fraccion": 0.01,
+    "max_iteraciones": 30,
+    "minimo_ajuste_q": 0.001,
+    "max_reintentos": 8,
+    "metrica": "cobertura_ponderada_pct"
+  },
+  "sha256_family": "aa8f6c4d900454e6bf1cc2c57ff1deac332117c92c788f670a1d7b0f580c736d"
+}

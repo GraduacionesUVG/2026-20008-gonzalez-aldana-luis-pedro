@@ -1,0 +1,30 @@
+{
+  "tolerancia_relativa": 1e-05,
+  "fuentes": {
+    "C:\\Users\\lp109\\Projects\\canasta-inteligente-gt\\data\\processed\\cobertura_cba_enigh\\respaldos_kernel\\20261010_190512_54ad12d0\\variable_0049.pkl": [
+      454831734,
+      1791680714070475900
+    ],
+    "C:\\Users\\lp109\\Projects\\canasta-inteligente-gt\\data\\processed\\cobertura_cba_enigh\\respaldos_kernel\\20261010_190512_54ad12d0\\variable_0065.pkl": [
+      454831734,
+      1791680715431339000
+    ],
+    "C:\\Users\\lp109\\Projects\\canasta-inteligente-gt\\data\\processed\\cobertura_cba_enigh\\respaldos_kernel\\20261010_190512_54ad12d0\\variable_0080.pkl": [
+      631863682,
+      1791680717493686200
+    ],
+    "C:\\Users\\lp109\\Projects\\canasta-inteligente-gt\\data\\processed\\cobertura_cba_enigh\\comparacion\\comparacion_costos_hogares.csv": [
+      2928825,
+      1791617555611559200
+    ],
+    "C:\\Users\\lp109\\Projects\\canasta-inteligente-gt\\data\\processed\\cobertura_cba_enigh\\comparacion\\auditoria_comparacion.csv": [
+      533420,
+      1791617534417155200
+    ],
+    "C:\\Users\\lp109\\Projects\\canasta-inteligente-gt\\data\\processed\\cobertura_cba_enigh\\comparacion\\exclusiones_comparacion.csv": [
+      298,
+      1791617534418651500
+    ]
+  },
+  "codigo": "a0baec55ab3cd75de29b51a8c83d78913826ecb097b5acda935269b74f842ea4"
+}
